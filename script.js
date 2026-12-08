@@ -11,8 +11,7 @@ async function getJoke() {
   try {
     const url =
       "https://v2.jokeapi.dev/joke/" +
-      categorySelect.value +
-      "?safe-mode";
+      categorySelect.value;
 
     const response = await fetch(url);
 
