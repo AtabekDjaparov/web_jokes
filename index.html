@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joke Generator</title>
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>😂</text></svg>'>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>😂 Joke Generator</h1>
+
+    <select id="category" aria-label="Joke category">
+      <option value="Any">🎲 Any category</option>
+      <option value="Programming">💻 Programming</option>
+      <option value="Pun">🤪 Puns</option>
+    </select>
+
+    <div class="joke" aria-live="polite">
+      <p id="setup">Get a joke!</p>
+      <p id="delivery"></p>
+    </div>
+
+    <button id="button" type="button">🎲 Get a new joke</button>
+
+    <p><small>Powered by <a href="https://jokeapi.dev" target="_blank" rel="noopener noreferrer">JokeAPI</a></small></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
